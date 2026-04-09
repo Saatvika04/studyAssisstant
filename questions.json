@@ -1,0 +1,53 @@
+{
+    "Python": [
+        {
+            "question": "What is Python mainly used for?",
+            "options": ["Web development only", "Programming and automation", "Typing documents", "Drawing diagrams"],
+            "answer": "B"
+        },
+        {
+            "question": "Which keyword is used to define a function in Python?",
+            "options": ["function", "define", "def", "fun"],
+            "answer": "C"
+        },
+        {
+            "question": "Which data type stores True or False values?",
+            "options": ["String", "Boolean", "Float", "List"],
+            "answer": "B"
+        }
+    ],
+    "Artificial Intelligence": [
+        {
+            "question": "AI stands for:",
+            "options": ["Automated Internet", "Artificial Intelligence", "Applied Information", "Advanced Interface"],
+            "answer": "B"
+        },
+        {
+            "question": "Which of the following is an AI application?",
+            "options": ["Voice assistant", "Calculator battery", "USB cable", "Keyboard light"],
+            "answer": "A"
+        },
+        {
+            "question": "Machine learning is a part of:",
+            "options": ["Networking", "Artificial Intelligence", "Operating systems", "Computer graphics"],
+            "answer": "B"
+        }
+    ],
+    "Data Structures": [
+        {
+            "question": "Which data structure follows FIFO order?",
+            "options": ["Stack", "Queue", "Tree", "Graph"],
+            "answer": "B"
+        },
+        {
+            "question": "Which data structure stores key-value pairs in Python?",
+            "options": ["Tuple", "Set", "Dictionary", "String"],
+            "answer": "C"
+        },
+        {
+            "question": "Which data structure follows LIFO order?",
+            "options": ["Queue", "Array", "Stack", "Linked list"],
+            "answer": "C"
+        }
+    ]
+}
